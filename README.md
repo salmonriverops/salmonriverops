@@ -1,13 +1,23 @@
-# Justin Smith · Business operator & AI systems builder
+# Justin Smith | Business operator & systems builder
 
-I’m the General Manager of Adventure Idaho. I grow service businesses, build teams and build systems that make operations easier to run.
+I build software and AI-assisted operating systems for service businesses, connecting data, people and processes to reduce administrative work and improve how businesses run.
 
-Our operation includes 44 seasonal staff across two bases. The operating platform I built helped reduce weekly planning from 20–40 hours to roughly 2–4, freeing time for training, marketing and running trips.
+At Adventure Idaho, I lead growth and operations for a seasonal team of 44. The systems I built helped reduce estimated weekly planning time from 20–40 hours to 2–4 in comparable busy weeks.
 
-## Selected work
-- [Adventure Idaho operating platform](https://justinsmith.build/work/operating-platform/): Connecting bookings, people, vehicles and equipment with operating rules and conflict checks.
-- [Constraint discovery battery](https://github.com/salmonriverops/constraint-battery): A Python/DuckDB tool that surfaces possible business constraints for human review.
+## Selected engineering work
 
-I’m interested in larger operating roles and partnerships to acquire and grow businesses.
+- [Crew scheduling and dispatch](https://justinsmith.build/work/dispatch/) — Replaced a whiteboard workflow with a shared crew board, qualification checks, resource assignments and human-reviewed changes.
+- [Connected operating platform](https://justinsmith.build/work/operating-platform/) — Database design, API integrations, operational constraints, equipment and workflow automation.
+- [Payroll preparation](https://justinsmith.build/work/payroll-preparation/) — Tested calculations, individual AI-assisted employee verification and human-controlled payroll approval.
+- [Sales Desk](https://justinsmith.build/sales-desk/) — Connects calls, texts, emails, booking records and payments to make follow-through visible.
+- [Constraint discovery battery](https://github.com/salmonriverops/constraint-battery) — Public Python/DuckDB research and evaluation tooling for discovering potential operating rules from business data.
 
-[More about my work](https://justinsmith.build/)
+## What I work with
+
+PostgreSQL, Supabase, Airtable, Python, DuckDB, JavaScript, TypeScript, Astro, REST APIs, MCP, workflow automation, regression testing and AI-assisted development.
+
+## Beyond software
+
+I've built and grown businesses, developed products, led teams, and used storytelling, websites and search to generate demand. [See the growth case study](https://justinsmith.build/work/demand-engine/).
+
+[Portfolio](https://justinsmith.build/) · [LinkedIn](https://www.linkedin.com/in/justin-smith-676517128/)
